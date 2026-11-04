@@ -1,0 +1,254 @@
+solid nld_hall_sensor_bracket
+  facet normal 0.0000 0.0000 -1.0000
+    outer loop
+      vertex 0.0000 0.0000 0.0000
+      vertex 40.0000 25.0000 0.0000
+      vertex 40.0000 0.0000 0.0000
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 -1.0000
+    outer loop
+      vertex 0.0000 0.0000 0.0000
+      vertex 0.0000 25.0000 0.0000
+      vertex 40.0000 25.0000 0.0000
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 1.0000
+    outer loop
+      vertex 0.0000 0.0000 6.0000
+      vertex 40.0000 0.0000 6.0000
+      vertex 40.0000 25.0000 6.0000
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 1.0000
+    outer loop
+      vertex 0.0000 0.0000 6.0000
+      vertex 40.0000 25.0000 6.0000
+      vertex 0.0000 25.0000 6.0000
+    endloop
+  endfacet
+  facet normal 0.0000 -1.0000 0.0000
+    outer loop
+      vertex 0.0000 0.0000 0.0000
+      vertex 40.0000 0.0000 0.0000
+      vertex 40.0000 0.0000 6.0000
+    endloop
+  endfacet
+  facet normal 0.0000 -1.0000 0.0000
+    outer loop
+      vertex 0.0000 0.0000 0.0000
+      vertex 40.0000 0.0000 6.0000
+      vertex 0.0000 0.0000 6.0000
+    endloop
+  endfacet
+  facet normal 0.0000 1.0000 0.0000
+    outer loop
+      vertex 40.0000 25.0000 0.0000
+      vertex 0.0000 25.0000 0.0000
+      vertex 0.0000 25.0000 6.0000
+    endloop
+  endfacet
+  facet normal 0.0000 1.0000 0.0000
+    outer loop
+      vertex 40.0000 25.0000 0.0000
+      vertex 0.0000 25.0000 6.0000
+      vertex 40.0000 25.0000 6.0000
+    endloop
+  endfacet
+  facet normal -1.0000 0.0000 0.0000
+    outer loop
+      vertex 0.0000 0.0000 0.0000
+      vertex 0.0000 0.0000 6.0000
+      vertex 0.0000 25.0000 6.0000
+    endloop
+  endfacet
+  facet normal -1.0000 0.0000 0.0000
+    outer loop
+      vertex 0.0000 0.0000 0.0000
+      vertex 0.0000 25.0000 6.0000
+      vertex 0.0000 25.0000 0.0000
+    endloop
+  endfacet
+  facet normal 1.0000 0.0000 0.0000
+    outer loop
+      vertex 40.0000 0.0000 0.0000
+      vertex 40.0000 25.0000 0.0000
+      vertex 40.0000 25.0000 6.0000
+    endloop
+  endfacet
+  facet normal 1.0000 0.0000 0.0000
+    outer loop
+      vertex 40.0000 0.0000 0.0000
+      vertex 40.0000 25.0000 6.0000
+      vertex 40.0000 0.0000 6.0000
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 -1.0000
+    outer loop
+      vertex 0.0000 0.0000 6.0000
+      vertex 6.0000 25.0000 6.0000
+      vertex 6.0000 0.0000 6.0000
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 -1.0000
+    outer loop
+      vertex 0.0000 0.0000 6.0000
+      vertex 0.0000 25.0000 6.0000
+      vertex 6.0000 25.0000 6.0000
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 1.0000
+    outer loop
+      vertex 0.0000 0.0000 65.0000
+      vertex 6.0000 0.0000 65.0000
+      vertex 6.0000 25.0000 65.0000
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 1.0000
+    outer loop
+      vertex 0.0000 0.0000 65.0000
+      vertex 6.0000 25.0000 65.0000
+      vertex 0.0000 25.0000 65.0000
+    endloop
+  endfacet
+  facet normal 0.0000 -1.0000 0.0000
+    outer loop
+      vertex 0.0000 0.0000 6.0000
+      vertex 6.0000 0.0000 6.0000
+      vertex 6.0000 0.0000 65.0000
+    endloop
+  endfacet
+  facet normal 0.0000 -1.0000 0.0000
+    outer loop
+      vertex 0.0000 0.0000 6.0000
+      vertex 6.0000 0.0000 65.0000
+      vertex 0.0000 0.0000 65.0000
+    endloop
+  endfacet
+  facet normal 0.0000 1.0000 0.0000
+    outer loop
+      vertex 6.0000 25.0000 6.0000
+      vertex 0.0000 25.0000 6.0000
+      vertex 0.0000 25.0000 65.0000
+    endloop
+  endfacet
+  facet normal 0.0000 1.0000 0.0000
+    outer loop
+      vertex 6.0000 25.0000 6.0000
+      vertex 0.0000 25.0000 65.0000
+      vertex 6.0000 25.0000 65.0000
+    endloop
+  endfacet
+  facet normal -1.0000 0.0000 0.0000
+    outer loop
+      vertex 0.0000 0.0000 6.0000
+      vertex 0.0000 0.0000 65.0000
+      vertex 0.0000 25.0000 65.0000
+    endloop
+  endfacet
+  facet normal -1.0000 0.0000 0.0000
+    outer loop
+      vertex 0.0000 0.0000 6.0000
+      vertex 0.0000 25.0000 65.0000
+      vertex 0.0000 25.0000 6.0000
+    endloop
+  endfacet
+  facet normal 1.0000 0.0000 0.0000
+    outer loop
+      vertex 6.0000 0.0000 6.0000
+      vertex 6.0000 25.0000 6.0000
+      vertex 6.0000 25.0000 65.0000
+    endloop
+  endfacet
+  facet normal 1.0000 0.0000 0.0000
+    outer loop
+      vertex 6.0000 0.0000 6.0000
+      vertex 6.0000 25.0000 65.0000
+      vertex 6.0000 0.0000 65.0000
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 -1.0000
+    outer loop
+      vertex 6.0000 5.0000 59.0000
+      vertex 55.0000 20.0000 59.0000
+      vertex 55.0000 5.0000 59.0000
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 -1.0000
+    outer loop
+      vertex 6.0000 5.0000 59.0000
+      vertex 6.0000 20.0000 59.0000
+      vertex 55.0000 20.0000 59.0000
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 1.0000
+    outer loop
+      vertex 6.0000 5.0000 65.0000
+      vertex 55.0000 5.0000 65.0000
+      vertex 55.0000 20.0000 65.0000
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 1.0000
+    outer loop
+      vertex 6.0000 5.0000 65.0000
+      vertex 55.0000 20.0000 65.0000
+      vertex 6.0000 20.0000 65.0000
+    endloop
+  endfacet
+  facet normal 0.0000 -1.0000 0.0000
+    outer loop
+      vertex 6.0000 5.0000 59.0000
+      vertex 55.0000 5.0000 59.0000
+      vertex 55.0000 5.0000 65.0000
+    endloop
+  endfacet
+  facet normal 0.0000 -1.0000 0.0000
+    outer loop
+      vertex 6.0000 5.0000 59.0000
+      vertex 55.0000 5.0000 65.0000
+      vertex 6.0000 5.0000 65.0000
+    endloop
+  endfacet
+  facet normal 0.0000 1.0000 0.0000
+    outer loop
+      vertex 55.0000 20.0000 59.0000
+      vertex 6.0000 20.0000 59.0000
+      vertex 6.0000 20.0000 65.0000
+    endloop
+  endfacet
+  facet normal 0.0000 1.0000 0.0000
+    outer loop
+      vertex 55.0000 20.0000 59.0000
+      vertex 6.0000 20.0000 65.0000
+      vertex 55.0000 20.0000 65.0000
+    endloop
+  endfacet
+  facet normal -1.0000 0.0000 0.0000
+    outer loop
+      vertex 6.0000 5.0000 59.0000
+      vertex 6.0000 5.0000 65.0000
+      vertex 6.0000 20.0000 65.0000
+    endloop
+  endfacet
+  facet normal -1.0000 0.0000 0.0000
+    outer loop
+      vertex 6.0000 5.0000 59.0000
+      vertex 6.0000 20.0000 65.0000
+      vertex 6.0000 20.0000 59.0000
+    endloop
+  endfacet
+  facet normal 1.0000 0.0000 0.0000
+    outer loop
+      vertex 55.0000 5.0000 59.0000
+      vertex 55.0000 20.0000 59.0000
+      vertex 55.0000 20.0000 65.0000
+    endloop
+  endfacet
+  facet normal 1.0000 0.0000 0.0000
+    outer loop
+      vertex 55.0000 5.0000 59.0000
+      vertex 55.0000 20.0000 65.0000
+      vertex 55.0000 5.0000 65.0000
+    endloop
+  endfacet
+endsolid nld_hall_sensor_bracket

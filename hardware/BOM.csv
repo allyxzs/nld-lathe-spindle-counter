@@ -1,0 +1,11 @@
+Item,Component,Specification / Model,Quantity,Role in NLD System,Notes
+1,Microcontroller,ESP32 DevKit V1 (ESP-WROOM-32 Dual-Core 240MHz),1,Hardware Interrupt Processing & I2C Controller,Uses GPIO 27 for <2us falling-edge ISR capture
+2,Hall Effect Sensor,Allegro A3144 (or KY-003 Hall Switch Module),1,Stationary Magnetic Field Detector,Open-collector output; positioned 2.5mm above chuck rim
+3,Neodymium Magnet,Grade N52 Rare-Earth Cylinder (8mm dia x 4mm thick),1,Rotating Magnetic Flux Emitter,Mounted in 3D-printed collar or epoxy-bonded on lathe chuck
+4,LCD Display,HD44780 16x2 Character LCD (Blue Backlight) + PCF8574 I2C Backpack,1,Real-Time Operator Readout (TURNS & RPM),Requires only 4 wires (VCC, GND, SDA, SCL)
+5,Battery Cell,18650 Li-Ion Rechargeable Cell (3.7V 2600mAh+),1,Autonomous Portable Power Supply,Housed inside control panel enclosure
+6,Power Management,TP4056 USB-C Charger + MT3608 5V Boost Converter,1,Battery Charging & Regulated 5V Rail,Provides clean 5V to LCD and ESP32 VIN pin
+7,High-Power Red LED,5mm Ultra-Bright Red LED (625nm, 3000mcd) or SMD Strobe,1,Visual Revolution Pulse Indicator,Flashes on each magnet pass with adaptive duration
+8,Pull-Up & Current Resistors,10k Ohm (Hall Pull-Up) + 220 Ohm (Red LED Current Limit),2,Signal Conditioning & LED Protection,1/4W 1% Metal Film Resistors
+9,Shielded Cable Harness,3-Core 22AWG Flexible Shielded Silicone Cable (1.2m),1,Sensor-to-Enclosure Signal & Power Routing,Oil-resistant jacket suitable for lathe environments
+10,Pushbutton & Power Switch,6x6mm Tactile Button (Reset) + SPST Rocker Switch (Power),2,Operator Controls,Panel-mounted on control box bezel
