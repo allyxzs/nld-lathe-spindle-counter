@@ -14,7 +14,7 @@ INO = (ROOT / "firmware/nld_spindle_counter/nld_spindle_counter.ino").read_text(
 
 
 def const(name):
-    match = re.search(rf"#define\s+{name}\s+(0x[0-9A-Fa-f]+|\d+)UL?", CONFIG)
+    match = re.search(rf"#define\s+{name}\s+(0x[0-9A-Fa-f]+|\d+)(?:UL)?\b", CONFIG)
     assert match, f"{name} não encontrado em config.h"
     return int(match.group(1), 0)
 
